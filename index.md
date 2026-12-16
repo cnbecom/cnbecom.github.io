@@ -10,8 +10,6 @@ I help teams turn ambiguous product ideas into shippable mobile and platform wor
 
 **Technical Depth** — Native mobile architecture, platform integration, API boundaries, observability, testing, and release quality.
 
-[View Product Leader Portfolio](./portfolio/c697d676-f985-4b4e-a3b1-8dba5a7aa15f/)
-
 This public homepage is intentionally concise. A detailed portfolio, private materials, and a PDF version can be shared directly for interview conversations.
 
 Feel free to email me at cnbecom (at) gmail (dot) com.
