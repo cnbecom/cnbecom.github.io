@@ -1,0 +1,1246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+      <meta name="robots" content="noindex,nofollow">
+
+    <title>Christopher Neil Becom | Product Portfolio</title>
+    <meta name="description" content="Product leadership portfolio for Christopher Neil Becom: customer insight, prioritization, stakeholder alignment, and product judgment.">
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #17211f;
+        --muted: #5a6863;
+        --line: #d8dfdc;
+        --paper: #fbfbf8;
+        --panel: #ffffff;
+        --accent: #0b6b61;
+        --accent-2: #b14c2f;
+        --wash: #eef4f1;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main {
+        width: min(100%, 1040px);
+        margin: 0 auto;
+        padding: 56px 24px 72px;
+      }
+
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 32px;
+      }
+
+      .eyebrow {
+        color: var(--accent-2);
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        margin: 0 0 12px;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        font-size: clamp(2.45rem, 6vw, 4.6rem);
+        line-height: 1;
+        margin: 0;
+        max-width: 860px;
+      }
+
+      .lede {
+        color: var(--muted);
+        font-size: 1.2rem;
+        margin: 24px 0 0;
+      }
+
+      .summary-grid {
+        display: grid;
+        gap: 18px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin: 34px 0 0;
+      }
+
+      .summary {
+        border-top: 3px solid var(--accent);
+        padding-top: 14px;
+      }
+
+      .summary h2,
+      .detail h2,
+      .project h2,
+      .note h2 {
+        font-size: 1rem;
+        margin: 0 0 8px;
+      }
+
+      .summary p,
+      .detail p,
+      .project p,
+      .note p {
+        color: var(--muted);
+        margin: 0;
+      }
+
+      .prose {
+        color: var(--muted);
+        max-width: 820px;
+      }
+
+      .prose p {
+        margin: 0 0 12px;
+      }
+
+      .detail-grid {
+        display: grid;
+        gap: 16px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .detail {
+        border-top: 1px solid var(--line);
+        padding-top: 14px;
+      }
+
+      section {
+        margin-top: 44px;
+      }
+
+      .section-title {
+        align-items: end;
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 18px;
+        padding-bottom: 10px;
+      }
+
+      .section-title h2 {
+        font-size: 1.4rem;
+        margin: 0;
+      }
+
+      .section-title span {
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .projects {
+        display: grid;
+        gap: 16px;
+      }
+
+      .project {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 22px;
+      }
+
+      .project a {
+        color: var(--accent);
+        display: inline-block;
+        font-weight: 700;
+        margin-top: 14px;
+        text-decoration-thickness: 0.08em;
+        text-underline-offset: 0.22em;
+      }
+
+      .project .prose p { color: var(--muted); margin: 0 0 12px; }
+      .project .prose ul, .project .prose ol { color: var(--muted); margin: 0 0 12px; padding-left: 24px; }
+      .project .prose li { margin-bottom: 4px; }
+      .project .prose strong { color: var(--ink); }
+      .project .prose a { color: var(--accent); display: inline; font-weight: inherit; margin-top: 0; }
+
+      .project .asset-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 12px;
+        margin-top: 14px;
+      }
+
+      .project .asset-gallery figure {
+        margin: 0;
+      }
+
+      .project .asset-gallery img {
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        height: 180px;
+        object-fit: contain;
+        width: 100%;
+      }
+
+      .project .asset-gallery figcaption {
+        color: var(--muted);
+        font-size: 0.75rem;
+        line-height: 1.35;
+        margin-top: 6px;
+      }
+
+      .tech-stack {
+        color: var(--muted);
+        font-size: 0.95rem;
+        line-height: 1.65;
+      }
+
+      .tech-stack p {
+        margin: 0 0 6px;
+      }
+
+      .tech-stack ul {
+        margin: 0 0 12px;
+        padding-left: 0;
+        list-style: none;
+      }
+
+      .tech-stack li {
+        margin-bottom: 4px;
+      }
+
+      .note {
+        background: var(--wash);
+        border-left: 4px solid var(--accent);
+        padding: 18px 20px;
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-top: 48px;
+        padding-top: 18px;
+      }
+
+      .section-intro {
+        color: var(--muted);
+        margin-bottom: 16px;
+        max-width: 820px;
+      }
+
+      .section-intro p {
+        margin: 0 0 12px;
+      }
+
+      .toc {
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        margin-top: 44px;
+        padding: 18px 0;
+      }
+
+      .toc h2 {
+        font-size: 1rem;
+        color: var(--muted);
+        margin: 0 0 12px;
+        font-weight: 600;
+      }
+
+      .toc ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 24px;
+      }
+
+      .toc a {
+        color: var(--accent);
+        text-decoration: none;
+        font-size: 0.95rem;
+      }
+
+      .toc a:hover {
+        text-decoration: underline;
+      }
+
+      /* --- Image hover / lightbox --- */
+      main img {
+        cursor: zoom-in;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      main img:hover {
+        transform: scale(1.03);
+        box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+      }
+
+      .lightbox-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.85);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: zoom-out;
+        z-index: 1000;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.2s ease, visibility 0.2s ease;
+      }
+
+      .lightbox-overlay.active {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .lightbox-overlay img {
+        max-width: 90vw;
+        max-height: 90vh;
+        object-fit: contain;
+        border: none;
+        border-radius: 4px;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+        cursor: default;
+        transform: none;
+        margin: 0;
+      }
+
+      .lightbox-overlay img:hover {
+        transform: none;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+      }
+
+      @media (max-width: 760px) {
+        main {
+          padding: 36px 18px 52px;
+        }
+
+        .summary-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .detail-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .section-title {
+          align-items: start;
+          display: block;
+        }
+
+        .section-title span {
+          display: block;
+          margin-top: 4px;
+        }
+      }
+
+      @media print {
+        body {
+          background: #fff;
+        }
+
+        main {
+          padding: 0;
+        }
+
+        .project,
+        .note {
+          break-inside: avoid;
+        }
+
+        .lightbox-overlay {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Christopher Neil Becom</p>
+        <h1>Product Leader</h1>
+        <p class="lede">I connect customer insight, business context, and technical feasibility to product decisions. My work spans focused consumer offerings, developer platforms, and early-stage products, with explicit choices about value, scope, ownership, and what not to build.</p>
+
+          <div class="summary-grid" aria-label="Portfolio focus areas">
+
+              <div class="summary">
+                <h2>Customer Insight and Product Judgment</h2>
+                <p>Direct customer conversations, support-reported journeys, and telemetry that can change the diagnosis before the next feature is built.</p>
+              </div>
+
+              <div class="summary">
+                <h2>Strategy and Prioritization</h2>
+                <p>Focused offerings, feasible scope, explicit opportunity costs, and recommendations grounded in the actual business and platform context.</p>
+              </div>
+
+              <div class="summary">
+                <h2>Alignment and Delivery</h2>
+                <p>Stakeholder influence, decision ownership, cross-team dependencies, and responsibility for the whole product beyond feature delivery.</p>
+              </div>
+
+          </div>
+
+      </header>
+
+
+        <section aria-labelledby="profile-heading">
+          <div class="section-title">
+            <h2 id="profile-heading">Profile</h2>
+          </div>
+          <div class="prose">
+            <p>I bring customer insight, business context, and technical depth to product definition, prioritization, and delivery. My background in psychology and institutional research informs how I frame problems, interpret evidence, and build stakeholder alignment.</p>
+
+<p>The cases below show how I translate a customer problem into a focused product decision, make the accepted tradeoff explicit, and carry the work through delivery and learning.</p>
+          </div>
+        </section>
+
+
+
+        <section aria-labelledby="work-modes-heading">
+          <div class="section-title">
+            <h2 id="work-modes-heading">How I Work</h2>
+          </div>
+          <div class="detail-grid">
+
+              <div class="detail">
+                <h2>Customer Insight and Problem Framing</h2>
+                <p>I start in the problem space, combining customer conversations, support journeys, observed behavior, and telemetry. I distinguish a feature request from the underlying need and a feasibility demonstration from customer validation.</p>
+              </div>
+
+              <div class="detail">
+                <h2>Business Context and Prioritization</h2>
+                <p>I connect scope to intended customer and business value, make alternatives and opportunity costs explicit, and separate outputs from outcomes. A smaller release should answer a useful question, not merely contain fewer features.</p>
+              </div>
+
+              <div class="detail">
+                <h2>Stakeholder Alignment and Whole-Product Ownership</h2>
+                <p>I clarify who recommends, who decides, and who supports the product after release. Technical depth makes feasibility and cost concrete. Onboarding, integration guidance, support readiness, and observability belong in the product experience.</p>
+              </div>
+
+          </div>
+        </section>
+
+
+
+        <nav class="toc" aria-label="Table of contents">
+          <h2>In This Portfolio</h2>
+          <ul>
+
+              <li><a href="#section-0">Selected Product Decisions / Epic Games</a></li>
+
+              <li><a href="#section-1">Current Discovery and Development</a></li>
+
+              <li><a href="#section-2">Supporting Product Experience / Insight</a></li>
+
+              <li><a href="#section-3">Supporting Product Experience / Early Career</a></li>
+
+
+              <li><a href="#tech-stack-heading">Technical Foundation</a></li>
+
+          </ul>
+        </nav>
+
+
+
+
+        <section aria-labelledby="section-0">
+          <div class="section-title">
+            <h2 id="section-0">Selected Product Decisions / Epic Games</h2>
+            <span>5 projects</span>
+          </div>
+
+            <div class="section-intro">
+              <p>I worked at Epic Games for nearly seven years on mobile and platform products. That arc began with an Authenticator app for iOS and Android, continued through Houseparty during a major growth surge, then a native Epic Games Store iOS client during the Apple litigation, then mobile platform stewardship for Epic Online Services SDK, and most recently Kotlin Multiplatform work across the Epic Games App and EGS Marketplace.</p>
+            </div>
+
+          <div class="projects">
+
+              <article class="project">
+                <h2>Authenticator / Customer Trust and Focused Scope</h2>
+
+                  <div class="prose"><p><strong>Customer and business context:</strong> Account-safety concerns called for a focused offering that could demonstrate care for users while serving a practical business and marketing rationale.</p>
+
+<p><strong>Evidence:</strong> I worked with Support to understand reported user journeys and incorporated that insight into the original Authenticator design.</p>
+
+<p><strong>Product decision:</strong> Keep the offering straightforward, with automatic 2FA setup and device-level login approval, rather than expanding the feature set. The team would own the whole product, including support and readiness for critical incidents.</p>
+
+<p><strong>Delivery state:</strong> Prepared for submission and released as an internal beta, pending executive sign-off. Later MFA/TOTP capabilities shipped in separate Epic app surfaces.</p>
+
+<p><strong>Outcome boundary:</strong> The intended outcome was a focused response to customer safety concerns, with clear ownership for the experience and its support.</p></div>
+
+
+
+                  <div class="asset-gallery">
+
+
+                      <figure>
+                        <img src="assets/epic-games-authenticator-home.png" alt="Epic Games Authenticator: Home">
+
+                          <figcaption>Epic Games Authenticator: Home</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-games-authenticator-account-list.png" alt="Epic Games Authenticator: Account List">
+
+                          <figcaption>Epic Games Authenticator: Account List</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-games-authenticator-login-approval.png" alt="Epic Games Authenticator: Login Approval">
+
+                          <figcaption>Epic Games Authenticator: Login Approval</figcaption>
+
+                      </figure>
+
+                  </div>
+
+              </article>
+
+              <article class="project">
+                <h2>EGS iOS / Prioritization and Opportunity Cost</h2>
+
+                  <div class="prose"><p><strong>Business context:</strong> A mandate to design and build quickly during the Apple dispute required a product recommendation, not just an implementation plan.</p>
+
+<p><strong>Stakeholder alignment:</strong> I developed recommendations with the Producer, acting as project manager, and presented scope, feasibility, and delivery tradeoffs to leadership including the CEO. Final investment, legal, and release approval remained with leadership.</p>
+
+<p><strong>Options and decision:</strong> Reuse the existing storefront inside native infrastructure rather than undertake a full native rebuild. A native rebuild was the better long-term product and the wrong choice for the window available.</p>
+
+<p><strong>Accepted cost:</strong> Defer native polish in exchange for a feasible release-candidate path, while preserving authentication, session handling, and platform readiness.</p>
+
+<p><strong>Result:</strong> A release candidate in roughly five months, pending legal and executive approval. The release candidate remained subject to legal and executive approval.</p></div>
+
+
+
+                  <div class="asset-gallery">
+
+
+                      <figure>
+                        <img src="assets/epic-games-store-ios-product-development.png" alt="Epic Games Store iOS: Product Development">
+
+                          <figcaption>Epic Games Store iOS: Product Development</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-games-store-ios-discover.png" alt="Epic Games Store iOS: Discover">
+
+                          <figcaption>Epic Games Store iOS: Discover</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-games-store-ios-two-factor-setup.png" alt="Epic Games Store iOS: Two-Factor Setup">
+
+                          <figcaption>Epic Games Store iOS: Two-Factor Setup</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-games-store-ios-settings.png" alt="Epic Games Store iOS: Settings">
+
+                          <figcaption>Epic Games Store iOS: Settings</figcaption>
+
+                      </figure>
+
+                  </div>
+
+              </article>
+
+              <article class="project">
+                <h2>Social Overlay and Voice Chat / Evidence and Ownership</h2>
+
+                  <div class="prose"><p><strong>Customer problem:</strong> Low Social Overlay engagement was being interpreted as weak customer interest. A separate Voice Chat initiative needed a reliable cross-team integration path.</p>
+
+<p><strong>Evidence and diagnosis:</strong> I examined cold versus warm render times, percentile distributions, and network context. The profile challenged the initial desirability diagnosis and redirected attention toward the load path.</p>
+
+<p><strong>Observed result:</strong> Telemetry informed refactoring that improved loading performance. The decision was to address the load path before treating low engagement as evidence against the feature.</p>
+
+<p><strong>Cross-functional decision:</strong> For Voice Chat, I led mobile-side integration across shared Kotlin, native clients, web, backend, and EOSSDK. Explicit lifecycle and ownership boundaries made the dependencies and product risks reviewable across teams.</p>
+
+<p><strong>Technical foundation:</strong> The work spanned a marketplace supporting six app variants. Later standards-based MFA/TOTP capability shipped in EGS mobile and the standalone Epic Games App. This is distinct from the original Authenticator beta.</p></div>
+
+
+
+                  <div class="asset-gallery">
+
+
+                      <figure>
+                        <img src="assets/epic-games-app-app-store-voice-chat.jpg" alt="Epic Games App: Voice Chat Party">
+
+                          <figcaption>Epic Games App: Voice Chat Party</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-games-app-app-store-social-party.jpg" alt="Epic Games App: Social Party">
+
+                          <figcaption>Epic Games App: Social Party</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-games-store-storefront.jpg" alt="Epic Games Store: Storefront">
+
+                          <figcaption>Epic Games Store: Storefront</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-games-store-social-overlay.png" alt="Epic Games Store: Social Overlay">
+
+                          <figcaption>Epic Games Store: Social Overlay</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-games-app-app-store-chats.jpg" alt="Epic Games App: App Store Listing, Chats">
+
+                          <figcaption>Epic Games App: App Store Listing, Chats</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-games-app-google-play-friends-chat.jpg" alt="Epic Games App: Google Play Listing">
+
+                          <figcaption>Epic Games App: Google Play Listing</figcaption>
+
+                      </figure>
+
+                  </div>
+
+              </article>
+
+              <article class="project">
+                <h2>EOSSDK / Customer Insight and the Whole Developer Product</h2>
+
+                  <div class="prose"><p><strong>Customers and evidence:</strong> Direct conversations with first-party SDK teams and third-party mobile integrators informed my understanding of integration needs and mobile constraints.</p>
+
+<p><strong>Product definition:</strong> Mobile parity meant more than API coverage. Lifecycle behavior, threading, networking, OS changes, platform bindings, and release validation all shaped whether the SDK worked for customers.</p>
+
+<p><strong>Prioritization:</strong> Partner onboarding was a practical lever within reach. I built mobile sample applications, proof-of-concept integrations, and documentation as internal end-to-end harnesses and external reference implementations.</p>
+
+<p><strong>Observed result:</strong> Mobile SDK stability improved for customers, with mobile constraints addressed as product requirements rather than exceptions to a desktop-first model.</p>
+
+<p><strong>Outcome boundary:</strong> The samples gave partners an implementation path to copy rather than reverse-engineer. Documentation, integration support, and validation were treated as part of the whole developer product.</p></div>
+
+
+
+                  <div class="asset-gallery">
+
+
+                      <figure>
+                        <img src="assets/epic-online-services-ios-sample-xcode.png" alt="Epic Online Services: iOS Sample in Xcode">
+
+                          <figcaption>Epic Online Services: iOS Sample in Xcode</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-online-services-ios-sample-app.png" alt="Epic Online Services: iOS Sample App">
+
+                          <figcaption>Epic Online Services: iOS Sample App</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-online-services-achievements-home.png" alt="Epic Online Services: Achievements Sample, Home">
+
+                          <figcaption>Epic Online Services: Achievements Sample, Home</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-online-services-achievements-definitions.png" alt="Epic Online Services: Achievements Sample, Definitions">
+
+                          <figcaption>Epic Online Services: Achievements Sample, Definitions</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/epic-online-services-payment-flow-checkout.png" alt="Epic Online Services: Payment-Flow Checkout">
+
+                          <figcaption>Epic Online Services: Payment-Flow Checkout</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/fortnite-logo.png" alt="Fortnite: Logo">
+
+                          <figcaption>Fortnite: Logo</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/fortnite-pro-am-stadium-e3-2018.jpg" alt="Fortnite: Pro-Am Stadium, E3 2018">
+
+                          <figcaption>Fortnite: Pro-Am Stadium, E3 2018</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/fall-guys-cover-art.jpg" alt="Fall Guys: Cover Art">
+
+                          <figcaption>Fall Guys: Cover Art</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/fall-guys-social-overlay.png" alt="Fall Guys: Social Overlay">
+
+                          <figcaption>Fall Guys: Social Overlay</figcaption>
+
+                      </figure>
+
+                  </div>
+
+              </article>
+
+              <article class="project">
+                <h2>Houseparty / Experimentation and Release Decisions</h2>
+
+                  <div class="prose"><p><strong>Product context:</strong> A consumer social application experienced a surge from roughly 3 million to more than 30 million daily active users. My contribution was feature delivery and release judgment within that environment.</p>
+
+<p><strong>Contribution:</strong> I supported feature delivery and cross-platform coordination while product priorities and production demands changed.</p>
+
+<p><strong>Evidence loop:</strong> Feature work used LaunchDarkly A/B testing and rollout control, paired with internal metrics and Grafana dashboards to examine user behavior, application health, and release risk.</p>
+
+<p><strong>Outcome boundary:</strong> The work connected implementation with behavioral evidence and controlled rollout, supporting product decisions during a period of rapidly changing demand.</p></div>
+
+
+
+                  <div class="asset-gallery">
+
+
+                      <figure>
+                        <img src="assets/houseparty-video-room-uno.png" alt="Houseparty: Video Room with UNO">
+
+                          <figcaption>Houseparty: Video Room with UNO</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/houseparty-video-room-reactions.png" alt="Houseparty: Video Room with Reactions">
+
+                          <figcaption>Houseparty: Video Room with Reactions</figcaption>
+
+                      </figure>
+
+                  </div>
+
+              </article>
+
+          </div>
+        </section>
+
+
+        <section aria-labelledby="section-1">
+          <div class="section-title">
+            <h2 id="section-1">Current Discovery and Development</h2>
+            <span>3 projects</span>
+          </div>
+
+            <div class="section-intro">
+              <p>OpenForm Studio, LLC is the current home for early-stage product framing and development with independent founders. The work ranges from a working booking system to planning-stage AI concepts and native game exploration, with customer validation still ahead.</p>
+            </div>
+
+          <div class="projects">
+
+              <article class="project">
+                <h2>Community Booking Platform / Problem Framing</h2>
+
+                  <div class="prose"><p><strong>Problem framing:</strong> The initial request was scheduling; the underlying problem was uncertainty about who had confirmed what. Those framings lead to different product choices.</p>
+
+<p><strong>Scope and decision:</strong> Shape a trustworthy booking workflow, with clear roles and a shared record of confirmed state. Use phased requirements, architecture slices, and partner review checkpoints rather than an exhaustive feature list.</p>
+
+<p><strong>Current evidence:</strong> One partner platform reached a working end-to-end system in under four weeks. This demonstrates implementation feasibility, not customer adoption, a public launch, or product-market fit.</p>
+
+<p><strong>Next validation:</strong> Test whether the proposed workflow addresses the confirmation problem before treating working software as demonstrated demand.</p>
+
+<p><strong>Status:</strong> In-progress public case study; working software, with customer validation still ahead.</p>
+
+<p>Public case study: <a href="https://github.com/cnbecom/community-booking-platform">Community booking platform</a></p></div>
+
+
+
+                  <div class="asset-gallery">
+
+
+                      <figure>
+                        <img src="assets/community-booking-platform-org-home.png" alt="Community Booking Platform: Organization Home">
+
+                          <figcaption>Community Booking Platform: Organization Home</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/community-booking-platform-org-calendar.png" alt="Community Booking Platform: Organization Calendar">
+
+                          <figcaption>Community Booking Platform: Organization Calendar</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/community-booking-platform-org-schedules.png" alt="Community Booking Platform: Organization Schedules">
+
+                          <figcaption>Community Booking Platform: Organization Schedules</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/community-booking-platform-performer-home.png" alt="Community Booking Platform: Performer Home">
+
+                          <figcaption>Community Booking Platform: Performer Home</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/community-booking-platform-performer-request.png" alt="Community Booking Platform: Performer Request">
+
+                          <figcaption>Community Booking Platform: Performer Request</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/community-booking-platform-performer-browse.png" alt="Community Booking Platform: Performer Browse">
+
+                          <figcaption>Community Booking Platform: Performer Browse</figcaption>
+
+                      </figure>
+
+                  </div>
+
+              </article>
+
+              <article class="project">
+                <h2>Turn-Based Mobile Game / Scope and Sequencing</h2>
+
+                  <div class="prose"><p><strong>Product direction:</strong> A native game for short turn-based matches using LLMs to validate turns and act as distinct players.</p>
+
+<p><strong>Prioritization:</strong> Choose iOS-first scope so one platform can feel finished instead of spreading effort across two. Accept a later Android launch; preserve a shared-core direction without claiming both platforms are complete.</p>
+
+<p><strong>Learning question:</strong> What is the smallest playable experience that can test the intended interaction? Technical implementation and market validation are different questions.</p>
+
+<p><strong>Status:</strong> Solo exploration and in-progress case-study work, before public release.</p>
+
+<p>Public case study: <a href="https://github.com/cnbecom/turn-based-mobile-game">Turn-based mobile game</a></p></div>
+
+
+
+              </article>
+
+              <article class="project">
+                <h2>Context-Aware AI Mobile App / Trust as a Product Constraint</h2>
+
+                  <div class="prose"><p><strong>Product direction:</strong> Context-aware, personalized content inside a native mobile workflow. The requirement is that generated output be grounded in the user’s source material.</p>
+
+<p><strong>Tradeoff:</strong> Accept less raw model range rather than an answer the product cannot ground. Failure behavior, human acceptance, and trust belong in the product definition, not just the model selection.</p>
+
+<p><strong>Next validation:</strong> Establish whether the proposed workflow solves a real customer problem, then separately test grounding and failure behavior. These are proposed learning steps, not completed experiments.</p>
+
+<p><strong>Status:</strong> Planning-stage product direction. Implementation and customer validation are future work.</p>
+
+<p>Public case study: <a href="https://github.com/cnbecom/context-aware-ai-integration">Context-aware AI mobile app</a></p></div>
+
+
+
+              </article>
+
+          </div>
+        </section>
+
+
+        <section aria-labelledby="section-2">
+          <div class="section-title">
+            <h2 id="section-2">Supporting Product Experience / Insight</h2>
+            <span>2 projects</span>
+          </div>
+
+          <div class="projects">
+
+              <article class="project">
+                <h2>TIAA-CREF</h2>
+
+                  <div class="prose"><p>The product problem was a consumer financial app whose release cycle stakeholders no longer trusted. The work was the path from a feature concept to estimated, groomed, shippable scope, and the release bar on the way out: defect triage, regression review, production investigation, and weekend validation during critical backend upgrades.</p>
+
+<p>I began on a feature team focused on retirement and investment guidance, then within roughly 90 days took on release readiness for that delivery cycle.</p>
+
+<p>I partnered with product managers, UX, analytics, QA, Android, business stakeholders, and client leadership to turn feature concepts into estimated, planned, groomed, and delivered work.</p>
+
+<p>Product judgment:</p>
+
+<ul>
+  <li>Partnered with product managers, UX, analytics, QA, and business stakeholders to turn feature concepts into estimated, groomed, delivered work, owning the translation step between stakeholder request and buildable scope.</li>
+  <li>Guided financial-product workflows end to end: requirements and use cases, technical validation, UX finalization, development, QA, and integration into a mature consumer app.</li>
+  <li>Owned release readiness for recurring releases of a consumer financial application, including defect triage, regression review, production investigation, and weekend validation during critical backend upgrades.</li>
+</ul>
+
+<p>Product and technical focus:</p>
+
+<ul>
+  <li>Guided financial-product workflows from discovery and technical validation through production delivery.</li>
+  <li>Integrated customer-support and payment-related features into a mature consumer app.</li>
+  <li>Worked with Objective-C, Swift 4.x, Core Animation, Fabric, Firebase, Charts, Crashlytics, analytics, authentication, networking, shared component libraries, and modular service layers with strong test coverage.</li>
+</ul>
+
+<p>The consumer app is now published as TIAA.</p>
+
+<ul>
+  <li>App Store (US): <a href="https://apps.apple.com/us/app/tiaa/id341447597">TIAA</a></li>
+  <li>Google Play: <a href="https://play.google.com/store/apps/details?id=com.mobile.tiaa.cref">TIAA</a></li>
+</ul></div>
+
+
+
+                  <div class="asset-gallery">
+
+
+                      <figure>
+                        <img src="assets/tiaa-app-store-account-features.png" alt="TIAA: App Store Listing, Account Features">
+
+                          <figcaption>TIAA: App Store Listing, Account Features</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/tiaa-app-store-schedule-a-meeting.png" alt="TIAA: App Store Listing, Schedule a Meeting">
+
+                          <figcaption>TIAA: App Store Listing, Schedule a Meeting</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/tiaa-app-store-retirement-summary.png" alt="TIAA: App Store Listing, Retirement Summary">
+
+                          <figcaption>TIAA: App Store Listing, Retirement Summary</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/tiaa-app-store-buy-fund.png" alt="TIAA: App Store Listing, Buy Fund">
+
+                          <figcaption>TIAA: App Store Listing, Buy Fund</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/tiaa-google-play-retirement-accounts.jpg" alt="TIAA: Google Play Listing, Retirement Accounts">
+
+                          <figcaption>TIAA: Google Play Listing, Retirement Accounts</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/tiaa-google-play-contribution-breakdown.jpg" alt="TIAA: Google Play Listing, Contribution Breakdown">
+
+                          <figcaption>TIAA: Google Play Listing, Contribution Breakdown</figcaption>
+
+                      </figure>
+
+                  </div>
+
+              </article>
+
+              <article class="project">
+                <h2>Procter and Gamble / Microsoft</h2>
+
+                  <div class="prose"><p>This product exploration built a voice-driven iOS workflow for HR-related tasks using Microsoft’s Cortana services. The product goal was to demonstrate how conversational input could simplify employee interactions with HR systems.</p>
+
+<p>My contribution combined product shaping with low-level mobile technical execution. The navigation model was intentionally straightforward so the executive presentation could focus attention on the voice interaction. I used Core Animation and Core Graphics to build a dynamic waveform that reflected vocal amplitude, then worked in C on a Core Audio layer to transform PCM audio from the device into byte data Cortana could process.</p>
+
+<p>Product judgment:</p>
+
+<ul>
+  <li>Shaped a product concept, conversational input to simplify employee interactions with HR systems, into an experience an executive audience could evaluate as real rather than as a slide.</li>
+  <li>Made a deliberate design tradeoff: kept the navigation model plain so attention stayed on the voice interaction actually being validated.</li>
+  <li>Built enough technical realism to establish feasibility, including a live waveform tied to vocal amplitude and a Core Audio path transforming device PCM audio into bytes Cortana could process.</li>
+</ul>
+
+<p>Product and technical focus:</p>
+
+<ul>
+  <li>Explored voice-driven HR task workflows and virtual-assistant integration.</li>
+  <li>Used Swift, Objective-C/C interop, Core Audio, PCM audio processing, Core Animation, Core Graphics, and web-service integration.</li>
+</ul></div>
+
+
+
+              </article>
+
+          </div>
+        </section>
+
+
+        <section aria-labelledby="section-3">
+          <div class="section-title">
+            <h2 id="section-3">Supporting Product Experience / Early Career</h2>
+            <span>6 projects</span>
+          </div>
+
+          <div class="projects">
+
+              <article class="project">
+                <h2>Earlier Independent AR Work / Feasibility Exploration</h2>
+
+                  <div class="prose"><p><strong>Context:</strong> This independent AR engagement predates OpenForm Studio’s March 2026 public formation.</p>
+
+<p><strong>Product problem:</strong> Turn an emerging-technology concept into a tangible mobile proof of concept for stakeholder evaluation.</p>
+
+<p><strong>Contribution:</strong> Built an iOS/Firebase/ARKit proof of concept and explained technical capabilities and constraints through demonstrations and research presentations.</p>
+
+<p><strong>Outcome boundary:</strong> A working proof of concept made the experience tangible for stakeholder and investor discussions, while leaving market validation as a separate question.</p></div>
+
+
+
+              </article>
+
+              <article class="project">
+                <h2>rSites</h2>
+
+                  <div class="prose"><p>A 2019 consulting engagement on a location manager and field-data tool for farmworker aid organizations. The cut was a spring beta with selected organizations, covering planning, collection, and follow-up for visits they were already making. A revamped iOS client stayed outside that beta.</p></div>
+
+
+
+              </article>
+
+              <article class="project">
+                <h2>Visual Merchandiser</h2>
+
+                  <div class="prose"><p>Visual Merchandiser was a retail operations product concept for department and clothing store customers. The product helped floor managers assign, track, and coordinate employee tasks across a physical retail environment.</p>
+
+<p>I implemented a check-in/check-out workflow using Core Bluetooth and iBeacons, tying task activity to physical locations. I also built a custom visual calendar that displayed retail events across day, month, and year views, with interactions for changing dates and managing assigned tasks.</p>
+
+<p>Product judgment:</p>
+
+<ul>
+  <li>Turned a retail floor-operations problem into a concrete mobile workflow for assigning, tracking, and coordinating employee tasks across a physical store.</li>
+  <li>Tied task state to physical location through Core Bluetooth and iBeacon check-in/check-out, so the product reflected where work actually happened instead of asking managers to self-report.</li>
+  <li>Designed a visual calendar across day, month, and year views around how floor managers plan retail events, and built it as a prototype that could be shown to prospective customers.</li>
+</ul>
+
+<p>Product and technical focus:</p>
+
+<ul>
+  <li>Explored location-aware task management, retail events, and floor operations workflows.</li>
+  <li>Used Core Bluetooth, iBeacons, custom calendar UI, Swift, and reusable view components.</li>
+</ul></div>
+
+
+
+                  <div class="asset-gallery">
+
+
+                      <figure>
+                        <img src="assets/visual-merchandiser-dashboard.png" alt="Visual Merchandiser: Dashboard">
+
+                          <figcaption>Visual Merchandiser: Dashboard</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/visual-merchandiser-daily-tasks.png" alt="Visual Merchandiser: Daily Tasks">
+
+                          <figcaption>Visual Merchandiser: Daily Tasks</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/visual-merchandiser-month-view.png" alt="Visual Merchandiser: Month View">
+
+                          <figcaption>Visual Merchandiser: Month View</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/visual-merchandiser-year-view.png" alt="Visual Merchandiser: Year View">
+
+                          <figcaption>Visual Merchandiser: Year View</figcaption>
+
+                      </figure>
+
+                  </div>
+
+              </article>
+
+              <article class="project">
+                <h2>MiraSDK</h2>
+
+                  <div class="prose"><p>MiraSDK was an iOS SDK for a targeted advertising platform that used background Bluetooth messages to proprietary IoT devices to trigger relevant content on enabled digital out-of-home screens.</p>
+
+<p>As the first iOS hire and sole mobile engineer on a three-person founding team, I led iOS SDK development and helped the company move from early technical concept toward partner-ready platform capability. I treated the SDK as a long-lived product, making decisions around API design, versioning, backward compatibility, error handling, resilience, manual testing, hardware testing, and release readiness.</p>
+
+<p>The work also required product and business judgment. I helped translate hardware constraints, platform limitations, UX expectations, battery impact, iOS backgrounding behavior, Bluetooth behavior, and evolving requirements into practical product guidance. In one case, identifying a critical iOS backgrounding and Bluetooth constraint invalidated an early product assumption and forced mitigation before more time or capital was spent in the wrong direction.</p>
+
+<p>I integrated with external libraries including Facebook Graph API and Twitter Fabric/Twitter Kit, and later supported front-end and backend development as company needs expanded.</p>
+
+<p>Product and technical focus:</p>
+
+<ul>
+  <li>Built SDK behavior around Bluetooth, proprietary devices, advertising triggers, partner integration, API design, versioning, backward compatibility, error handling, resilience, and release validation.</li>
+  <li>Worked with Objective-C, Bluetooth, Facebook Graph API, Twitter Fabric/Twitter Kit, Sails.js, Express.js, React.js, and AWS technologies.</li>
+</ul></div>
+
+
+
+              </article>
+
+              <article class="project">
+                <h2>My Daily Rebus</h2>
+
+                  <div class="prose"><p>An independently built puzzle app, taken from idea through App Store release and maintenance. The product was a small content loop: rebus puzzles, a collection, and native motion, with Firebase behind it.</p></div>
+
+
+
+                  <div class="asset-gallery">
+
+
+                      <figure>
+                        <img src="assets/my-daily-rebus-about.png" alt="My Daily Rebus: About">
+
+                          <figcaption>My Daily Rebus: About</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/my-daily-rebus-puzzle-collection.png" alt="My Daily Rebus: Puzzle Collection">
+
+                          <figcaption>My Daily Rebus: Puzzle Collection</figcaption>
+
+                      </figure>
+
+
+                      <figure>
+                        <img src="assets/my-daily-rebus-puzzle.png" alt="My Daily Rebus: Puzzle">
+
+                          <figcaption>My Daily Rebus: Puzzle</figcaption>
+
+                      </figure>
+
+                  </div>
+
+              </article>
+
+              <article class="project">
+                <h2>What&#39;s Around</h2>
+
+                  <div class="prose"><p>An early Google Glass application, the 74th released. As the wearer moved, nearby landmarks updated on the display with distance and, where available, Google Places review context.</p></div>
+
+
+
+                  <div class="asset-gallery">
+
+
+                      <figure>
+                        <img src="assets/whats-around-triangle-business-journal-2014.jpg" alt="What&#39;s Around: Press Coverage, 2014">
+
+                          <figcaption>What&#39;s Around: Press Coverage, 2014</figcaption>
+
+                      </figure>
+
+                  </div>
+
+              </article>
+
+          </div>
+        </section>
+
+
+
+        <section aria-labelledby="tech-stack-heading">
+          <div class="section-title">
+            <h2 id="tech-stack-heading">Technical Foundation</h2>
+          </div>
+          <div class="tech-stack">
+            <p><strong>Product:</strong> Customer discovery, support-informed journeys, problem framing, prioritization, requirements, stakeholder alignment, product analytics, and release readiness.</p>
+
+<p><strong>Native and platform depth:</strong> iOS, Swift, Objective-C, Kotlin Multiplatform, SDK/API boundaries, authentication, observability, and integration testing.</p>
+
+<p><strong>Supporting implementation:</strong> Firebase, Python, Android collaboration, and cloud-backed products. React, TypeScript, and JavaScript are current capability-building areas, not established fluency equivalent to native iOS.</p>
+
+<p><strong>AI:</strong> Human-reviewed planning, implementation, and product direction. AI tooling, prototypes, and production AI are distinct; OpenForm concepts do not imply deployed AI capability.</p>
+
+<p><strong>Continuing learning:</strong> AIPMM Certified Product Manager study through Productside, in progress. Coursework informs the operating perspective; it is not an earned certification or proof of historical pricing, market-sizing, or go-to-market ownership.</p>
+          </div>
+        </section>
+
+
+      <section aria-labelledby="availability-heading">
+        <div class="note">
+          <h2 id="availability-heading">Detailed Portfolio Available By Request</h2>
+          <p>This public portfolio is intentionally sanitized. More detailed project context, private portfolio materials, and a PDF version can be shared directly for interview conversations when deeper review is appropriate.</p>
+        </div>
+      </section>
+
+      <footer>
+        <p>Detailed project context, private portfolio materials, and references are available for interview conversations.</p>
+
+          <p>cnbecom (at) gmail (dot) com</p>
+
+      </footer>
+    </main>
+    <script>
+      (function() {
+        var overlay = document.createElement('div');
+        overlay.className = 'lightbox-overlay';
+        var lbImg = document.createElement('img');
+        overlay.appendChild(lbImg);
+        document.body.appendChild(overlay);
+
+        document.querySelectorAll('main img').forEach(function(img) {
+          img.addEventListener('click', function() {
+            lbImg.src = this.src;
+            lbImg.alt = this.alt;
+            overlay.classList.add('active');
+          });
+        });
+
+        overlay.addEventListener('click', function() {
+          overlay.classList.remove('active');
+        });
+
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape') overlay.classList.remove('active');
+        });
+      })();
+    </script>
+    <script data-goatcounter="https://cnbecom.goatcounter.com/count"
+            async src="https://gc.zgo.at/count.js"></script>
+  </body>
+</html>
